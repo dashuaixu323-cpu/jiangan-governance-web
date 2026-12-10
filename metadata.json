@@ -1,0 +1,6 @@
+{
+  "name": "江岸区基层治理一体化管理平台",
+  "description": "江岸区基层治理一体化管理平台 - 社区工作者考核管理系统原型（首页与左侧菜单及角色权限演示）",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
